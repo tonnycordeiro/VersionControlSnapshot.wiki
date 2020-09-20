@@ -1,9 +1,9 @@
 <p><strong>Configura&ccedil;&otilde;es no App.config:</strong></p>
-```
+
 <setting name="MapFolderPropertiesSource_FilePath" serializeAs="String">   <value>.\Configurations\MapFolderPropertiesSource.xml</value> </setting> 
  
 <setting name="NetworkPathAccessSettings_FilePath" serializeAs="String">   <value>.\Configurations\NetworkPathAccessSettings.xml</value> </setting> 
-```
+
 
 <p>Obs: Caso o valor seja deixado em branco (&lt;value&gt;&lt;/value&gt;), n&atilde;o ser&atilde;o criados arquivos a partir do respectivo gerador de arquivos.</p>
 <p><strong>Exemplo:</strong></p>
