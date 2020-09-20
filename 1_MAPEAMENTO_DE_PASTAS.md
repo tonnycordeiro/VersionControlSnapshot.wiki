@@ -12,18 +12,25 @@
 
 <p>Obs: Caso o valor seja deixado em branco (&lt;value&gt;&lt;/value&gt;), n&atilde;o ser&atilde;o criados arquivos a partir do respectivo gerador de arquivos.</p>
 <p><strong>Exemplo:</strong></p>
-<p>&lt;MapFolderProperties&gt;</p>
-<p>&nbsp; &lt;MapFolderPopertyItem&gt;</p>
-<p>&nbsp;&nbsp;&nbsp; &lt;Source&gt;\\10.10.215.114\c$\Inetpub\wwwroot\Site&lt;/Source&gt;</p>
-<p>&nbsp;&nbsp;&nbsp; &lt;TargetFolder&gt;PainelControle&lt;/TargetFolder&gt;</p>
-<p>&nbsp; &lt;/MapFolderPopertyItem&gt;</p>
-<p>&nbsp; &lt;MapFolderPopertyItem&gt;</p>
-<p>&nbsp;&nbsp;&nbsp; &lt;Source&gt;C:\inetpub\wwwroot\PortalWeb&lt;/Source&gt;</p>
-<p>&nbsp;&nbsp;&nbsp; &lt;TargetFolder&gt;SPortal&lt;/TargetFolder&gt;</p>
-<p>&nbsp; &lt;/MapFolderPopertyItem&gt;</p>
-<p>&lt;/MapFolderProperties&gt;</p>
-<p><em>Source:</em> Endere&ccedil;o completo (full path) no servidor ou na rede que cont&eacute;m todos os arquivos a serem copiados.</p>
-<p><em>TargetFolder:</em> Pasta de destino dos arquivos a serem gerados.</p>
+
+
+```
+<MapFolderProperties>
+  <MapFolderPopertyItem>
+    <Source>\\10.10.215.114\c$\Inetpub\wwwroot\Site</Source>
+    <TargetFolder>PainelControle</TargetFolder>
+  </MapFolderPopertyItem>
+
+  <MapFolderPopertyItem>
+    <Source>C:\inetpub\wwwroot\PortalWeb</Source>
+    <TargetFolder>SPortal</TargetFolder>
+  </MapFolderPopertyItem>
+
+</MapFolderProperties>
+```
+
+><p><em>Source:</em> Endere&ccedil;o completo (full path) no servidor ou na rede que cont&eacute;m todos os arquivos a serem copiados.</p>
+-><p><em>TargetFolder:</em> Pasta de destino dos arquivos a serem gerados.</p>
 <p><strong>Observa&ccedil;&otilde;es:</strong></p>
 <p>Caso haja mapeamentos de pastas na rede, os dados de autentica&ccedil;&atilde;o de usu&aacute;rios devem ser informados no arquivo &ldquo;NetworkPathAccessSettings.xml&rdquo;, conforme exemplo:</p>
 <p>&lt;NetworkPathAccessSettings&gt;</p>
