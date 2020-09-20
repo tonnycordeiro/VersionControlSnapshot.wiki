@@ -1,11 +1,10 @@
 <p><strong>Configura&ccedil;&otilde;es no App.config:</strong></p>
-<p>&lt;setting name="MapFolderPropertiesSource_FilePath" serializeAs="String"&gt;</p>
-<p>&nbsp; &lt;value&gt;.\Configurations\MapFolderPropertiesSource.xml&lt;/value&gt;</p>
-<p>&lt;/setting&gt;</p>
-<p>&nbsp;</p>
-<p>&lt;setting name="NetworkPathAccessSettings_FilePath" serializeAs="String"&gt;</p>
-<p>&nbsp; &lt;value&gt;.\Configurations\NetworkPathAccessSettings.xml&lt;/value&gt;</p>
-<p>&lt;/setting&gt;</p>
+```
+<setting name="MapFolderPropertiesSource_FilePath" serializeAs="String">   <value>.\Configurations\MapFolderPropertiesSource.xml</value> </setting> 
+ 
+<setting name="NetworkPathAccessSettings_FilePath" serializeAs="String">   <value>.\Configurations\NetworkPathAccessSettings.xml</value> </setting> 
+```
+
 <p>Obs: Caso o valor seja deixado em branco (&lt;value&gt;&lt;/value&gt;), n&atilde;o ser&atilde;o criados arquivos a partir do respectivo gerador de arquivos.</p>
 <p><strong>Exemplo:</strong></p>
 <p>&lt;MapFolderProperties&gt;</p>
