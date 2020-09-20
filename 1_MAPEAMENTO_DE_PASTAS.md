@@ -1,6 +1,6 @@
 <p><strong>Configura&ccedil;&otilde;es no App.config:</strong></p>
 
-```
+```XML
 <setting name="MapFolderPropertiesSource_FilePath" serializeAs="String">
   <value>.\Configurations\MapFolderPropertiesSource.xml</value>
 </setting> 
@@ -14,7 +14,7 @@
 <p><strong>Exemplo:</strong></p>
 
 
-```
+```XML
 <MapFolderProperties>
   <MapFolderPopertyItem>
     <Source>\\10.10.215.114\c$\Inetpub\wwwroot\Site</Source>
@@ -32,7 +32,7 @@
 ><p><em>Source:</em> Endere&ccedil;o completo (full path) no servidor ou na rede que cont&eacute;m todos os arquivos a serem copiados.</p>
 ><p><em>TargetFolder:</em> Pasta de destino dos arquivos a serem gerados.</p>
 
-```
+```XML
 <NetworkPathAccessSettings>
   <NetworkPathAccessItem>
     <NetAddress>10.10.215.114</NetAddress>
