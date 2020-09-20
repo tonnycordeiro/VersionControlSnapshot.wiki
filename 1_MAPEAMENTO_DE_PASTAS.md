@@ -30,7 +30,7 @@
 ```
 
 ><p><em>Source:</em> Endere&ccedil;o completo (full path) no servidor ou na rede que cont&eacute;m todos os arquivos a serem copiados.</p>
--><p><em>TargetFolder:</em> Pasta de destino dos arquivos a serem gerados.</p>
+><p><em>TargetFolder:</em> Pasta de destino dos arquivos a serem gerados.</p>
 <p><strong>Observa&ccedil;&otilde;es:</strong></p>
 <p>Caso haja mapeamentos de pastas na rede, os dados de autentica&ccedil;&atilde;o de usu&aacute;rios devem ser informados no arquivo &ldquo;NetworkPathAccessSettings.xml&rdquo;, conforme exemplo:</p>
 <p>&lt;NetworkPathAccessSettings&gt;</p>
