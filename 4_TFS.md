@@ -1,14 +1,18 @@
 <p><strong>Configura&ccedil;&otilde;es no App.config:</strong></p>
 <p>Configura&ccedil;&otilde;es referentes &agrave;s <strong>credenciais de acesso ao TFS</strong>:</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;setting name="TfsUserName" serializeAs="String"&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;value&gt;DOMINIO\user-name&lt;/value&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/setting&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;setting name="TfsPassword" serializeAs="String"&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;value&gt;123456789&lt;/value&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/setting&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;setting name="TfsOwner" serializeAs="String"&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;value&gt;tfs-owner&lt;/value&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/setting&gt;</p>
+
+```XML
+      <setting name="TfsUserName" serializeAs="String">
+        <value>DOMINIO\user-name</value>
+      </setting>
+      <setting name="TfsPassword" serializeAs="String">
+        <value>123456789</value>
+      </setting>
+      <setting name="TfsOwner" serializeAs="String">
+        <value>tfs-owner</value>
+      </setting>
+```
+
 <p>&nbsp;</p>
 <p>Obs: Esse ser&aacute; o usu&aacute;rio padr&atilde;o que ser&aacute; utilizado em todos os clientes</p>
 <p>&nbsp;</p>
