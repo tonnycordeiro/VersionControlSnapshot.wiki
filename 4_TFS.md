@@ -18,18 +18,22 @@
 <p>&nbsp;</p>
 <p>Configura&ccedil;&otilde;es referentes aos <strong>mapeamentos dos reposit&oacute;rios</strong>:</p>
 <p>&nbsp;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;setting name="CollectionURI" serializeAs="String"&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;value&gt;http://197.12.113.20:8080/tfs/companycollection&lt;/value&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/setting&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;setting name="WorkspaceName" serializeAs="String"&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;value&gt;WORKSPACE-NAME&lt;/value&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/setting&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;setting name="ServerRepositoryPath" serializeAs="String"&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;value&gt;$/CLIENT1/SNAPSHOT&lt;/value&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/setting&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;setting name="LocalRepositoryPath" serializeAs="String"&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;value&gt;D:\SNAPSHOT\FILES&lt;/value&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/setting&gt;</p>
+
+```XML
+      <setting name="CollectionURI" serializeAs="String">
+        <value>http://197.12.113.20:8080/tfs/companycollection</value>
+      </setting>
+      <setting name="WorkspaceName" serializeAs="String">
+        <value>WORKSPACE-NAME</value>
+      </setting>
+      <setting name="ServerRepositoryPath" serializeAs="String">
+        <value>$/CLIENT1/SNAPSHOT</value>
+      </setting>
+      <setting name="LocalRepositoryPath" serializeAs="String">
+        <value>D:\SNAPSHOT\FILES</value>
+      </setting>
+```
+
 <p>&nbsp;</p>
 <p>Obs: Caso o espa&ccedil;o de trabalho (workspace) n&atilde;o exista, ser&aacute; criado um novo e ser&atilde;o feitos os mapeamentos dos reposit&oacute;rios local e remoto conforme configurado.</p>
 <p>ATEN&Ccedil;&Atilde;O: Conceder permiss&atilde;o de escrita &agrave; pasta criada em &ldquo;LocalRepositoryPath&rdquo;</p>
