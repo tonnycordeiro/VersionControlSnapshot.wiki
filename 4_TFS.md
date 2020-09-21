@@ -130,7 +130,9 @@
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>Aten&ccedil;&atilde;o: Utilizar &ldquo;<em>IgnoreComments</em>&rdquo; na pasta de destino dos arquivos que guardam a configura&ccedil;&atilde;o do CADDBM &eacute; uma boa pr&aacute;tica, uma vez que cada vez que o processo cfg_param_utility_console.exe &eacute; executado s&atilde;o criados arquivos XML com a data de cria&ccedil;&atilde;o registrada em coment&aacute;rios.</p>
-<p>&lt;Path&gt;PARAMETERS&lt;/Path&gt;</p>
-<p>&lt;FileTransferCondition&gt;IF_DIFF&lt;/FileTransferCondition&gt;</p>
-<p>&lt;XmlDiffOptions&gt;IgnoreChildOrder|IgnoreNamespaces|IgnoreComments&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/XmlDiffOptions&gt;</p>
-<p>&nbsp;</p>
+
+```XML
+<Path>PARAMETERS</Path>
+<FileTransferCondition>IF_DIFF</FileTransferCondition>
+<XmlDiffOptions>IgnoreChildOrder|IgnoreNamespaces|IgnoreComments</XmlDiffOptions>
+```
