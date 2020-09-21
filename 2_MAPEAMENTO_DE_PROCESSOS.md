@@ -27,6 +27,9 @@
   </ProcessCommandLinePopertyItem>
 </ProcessCommandLinePorperties>
 ```
+>_ProcessFileName_: Nome ou endereço completo do arquivo executável.
+><br/>_ProcessArguments_: Argumentos a serem passados ao processo.
+><br/>_TargetFolder_: Pasta de destino dos arquivos a serem gerados. 
 
 <p>&nbsp;</p>
 <p><strong>Substitui&ccedil;&otilde;es autom&aacute;ticas de textos:</strong></p>
