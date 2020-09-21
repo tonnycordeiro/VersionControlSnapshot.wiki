@@ -1,7 +1,11 @@
 <p><strong>Configura&ccedil;&otilde;es no App.config:</strong></p>
-<p>&lt;setting name="SqlPropertiesSource_FilePath" serializeAs="String"&gt;</p>
-<p>&nbsp; &lt;value&gt;.\Configurations\SqlPropertiesSource.xml&lt;/value&gt;</p>
-<p>&lt;/setting&gt;</p>
+
+```XML
+<setting name="SqlPropertiesSource_FilePath" serializeAs="String">
+  <value>.\Configurations\SqlPropertiesSource.xml</value>
+</setting>
+```
+
 <p>Obs: Caso o valor seja deixado em branco (&lt;value&gt;&lt;/value&gt;), n&atilde;o ser&atilde;o criados arquivos a partir do respectivo gerador de arquivos.</p>
 <p>Exemplo:</p>
 <p>&lt;SqlProperties&gt;</p>
