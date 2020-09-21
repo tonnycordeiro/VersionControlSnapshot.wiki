@@ -89,14 +89,18 @@
 ```
 <p>Obs: Caso o valor seja deixado em branco (&lt;value&gt;&lt;/value&gt;), o arquivo ser&aacute; enviado se houver alguma diferen&ccedil;a detectada pelo servi&ccedil;o do TFS.</p>
 <p><strong>Exemplo:</strong></p>
-<p>&lt;DiffFilesAttributes&gt;</p>
-<p>&nbsp; &lt;DiffFilesAttributesItem&gt;</p>
-<p>&nbsp;&nbsp;&nbsp; &lt;Path&gt;CAD\CADDBM\PARAMETERS&lt;/Path&gt;</p>
-<p>&nbsp;&nbsp;&nbsp; &lt;FileTransferCondition&gt;IF_DIFF&lt;/FileTransferCondition&gt;</p>
-<p>&nbsp;&nbsp;&nbsp; &lt;XmlDiffOptions&gt;IgnoreChildOrder|IgnoreNamespaces|IgnoreComments&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/XmlDiffOptions&gt;</p>
-<p>&nbsp; &lt;/DiffFilesAttributesItem&gt;</p>
-<p>&lt;/DiffFilesAttributes&gt;</p>
-<p><em>Path</em>: Pasta cujos arquivos ser&atilde;o verificados</p>
+
+```XML
+<DiffFilesAttributes>
+  <DiffFilesAttributesItem>
+    <Path>CAD\CADDBM\PARAMETERS</Path>
+    <FileTransferCondition>IF_DIFF</FileTransferCondition>
+    <XmlDiffOptions>IgnoreChildOrder|IgnoreNamespaces|IgnoreComments         </XmlDiffOptions>
+  </DiffFilesAttributesItem>
+</DiffFilesAttributes>
+```
+
+><p><em>Path</em>: Pasta cujos arquivos ser&atilde;o verificados</p>
 <p>&nbsp;</p>
 <p><em>FileTransferCondition</em>: Verifica se o arquivo ser&aacute; copiado baseado nas condi&ccedil;&otilde;es:</p>
 <ul>
