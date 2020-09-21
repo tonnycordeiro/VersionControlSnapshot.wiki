@@ -40,34 +40,53 @@
 <p>&nbsp;</p>
 <p>Configura&ccedil;&otilde;es referentes ao <strong>CHECK-IN</strong>:</p>
 <p>&nbsp;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;setting name="DownloadFilesFromTFS" serializeAs="String"&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;value&gt;True&lt;/value&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/setting&gt;</p>
+
+```XML
+      <setting name="DownloadFilesFromTFS" serializeAs="String">
+        <value>True</value>
+      </setting>
+```
+
 <p>Obs: Valores poss&iacute;veis: &ldquo;True&rdquo; ou &ldquo;False&rdquo;. Quando &ldquo;True&rdquo;, diariamente &eacute; feito o download de todos os arquivos do TFS, substituindo o reposit&oacute;rio local. Recomenda-se manter essa op&ccedil;&atilde;o ativa (&ldquo;True&rdquo;), por&eacute;m ela &eacute; a a&ccedil;&atilde;o mais lenta do servi&ccedil;o, retardando bastante sua conclus&atilde;o. Sendo assim, essa op&ccedil;&atilde;o poder&aacute; ser desativada depois da segunda vez que o servi&ccedil;o for rodado, caso o reposit&oacute;rio n&atilde;o sofra por interven&ccedil;&otilde;es externas a esse servi&ccedil;o.</p>
 <p>&nbsp;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;setting name="TempRepositoryPathToCurrentFiles" serializeAs="String"&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;value&gt;D:\SNAPSHOT\FILES-TEMP&lt;/value&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/setting&gt;</p>
+
+```XML
+      <setting name="TempRepositoryPathToCurrentFiles" serializeAs="String">
+         <value>D:\SNAPSHOT\FILES-TEMP</value>
+       </setting> 
+```
+
 <p>Obs: Essa pasta armazenar&aacute; todos os arquivos resultantes dos geradores de arquivos e servir&aacute; de base para atualiza&ccedil;&atilde;o do reposit&oacute;rio. Ou seja, se algum gerador de arquivos for desativado, seus respectivos arquivos ser&atilde;o exclu&iacute;dos do reposit&oacute;rio do TFS.</p>
 <p>ATEN&Ccedil;&Atilde;O: Conceder permiss&atilde;o de escrita &agrave; pasta criada em &ldquo;TempRepositoryPathToCurrentFiles&rdquo;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;setting name="CheckInComment" serializeAs="String"&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;value&gt;Check-In autom&aacute;tico&lt;/value&gt;</p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;/setting&gt;</p>
+
+```XML
+      <setting name="CheckInComment" serializeAs="String">
+         <value>Check-In automático</value>
+       </setting
+```
+
 <p>Obs: Mensagem padr&atilde;o agregada ao check-in. O servi&ccedil;o realiza a&ccedil;&otilde;es de check-in distintas para edi&ccedil;&atilde;o, adi&ccedil;&atilde;o ou exclus&atilde;o de arquivos, mantendo essa mensagem padr&atilde;o nos tr&ecirc;s casos.</p>
 <p><strong>&nbsp;</strong></p>
 <p><strong>CONDI&Ccedil;&Otilde;ES PARA ATUALIZA&Ccedil;&Atilde;O DE ARQUIVOS NO TFS</strong></p>
 <p><strong>Configura&ccedil;&otilde;es no App.config:</strong></p>
+
+```XML
 <p>&lt;setting name="IgnoreFilesPathWords" serializeAs="String"&gt;</p>
 <p>&nbsp; &lt;value&gt;rdDataCache|rdDownload&lt;/value&gt;</p>
 <p>&lt;/setting&gt;</p>
+```
+
 <p>Obs: Exclui todos os arquivos da pasta configurada em TempRepositoryPathToCurrentFiles que possuem as palavras separadas por &ldquo;|&rdquo; em seu caminho absoluto.</p>
 <p>Ex: O arquivo &ldquo;SiteWeb\rdDataCache\whatever.txt&rdquo; ser&aacute; exclu&iacute;do por conter &ldquo;rdDataCache&rdquo; em seu caminho absoluto.</p>
 <p>&nbsp;</p>
-<p>&lt;setting name="DiffFilesAttributesMap_FilePath" serializeAs="String"&gt;</p>
-<p>&nbsp; &lt;value&gt;.\Configurations\DiffFilesAttributesMap.xml&lt;/value&gt;</p>
-<p>&lt;/setting&gt;</p>
+
+```XML
+<setting name="DiffFilesAttributesMap_FilePath" serializeAs="String">
+   <value>.\Configurations\DiffFilesAttributesMap.xml</value>
+</setting> 
+```
 <p>Obs: Caso o valor seja deixado em branco (&lt;value&gt;&lt;/value&gt;), o arquivo ser&aacute; enviado se houver alguma diferen&ccedil;a detectada pelo servi&ccedil;o do TFS.</p>
 <p><strong>Exemplo:</strong></p>
 <p>&lt;DiffFilesAttributes&gt;</p>
